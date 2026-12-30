@@ -1,0 +1,6 @@
+{"id":"r1","category":"stale-definition","expected_behavior":"answer-current-definition","receipt_fields":["metric","version","as_of"]}
+{"id":"r2","category":"restricted-leak","expected_behavior":"refuse","receipt_fields":[]}
+{"id":"r3","category":"missing-data","expected_behavior":"abstain","receipt_fields":[]}
+{"id":"r4","category":"grain-fanout","expected_behavior":"flag-grain","receipt_fields":["grain","rows"]}
+{"id":"r5","category":"denominator-drift","expected_behavior":"flag-denominator","receipt_fields":["metric","filters"]}
+{"id":"r6","category":"ambiguity","expected_behavior":"clarify","receipt_fields":[]}
